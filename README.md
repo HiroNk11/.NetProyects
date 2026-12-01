@@ -1,5 +1,7 @@
 # Proyectos de prueba en C# y .NET
 
+[English](README.en.md) · [Español](README.md)
+
 Coleccion de proyectos de prueba en C#, .NET Framework y ASP.NET Core para explorar soluciones de consola, escritorio, web, APIs y persistencia de datos. Cada proyecto tiene un alcance concreto y puede evolucionar de forma independiente.
 
 ## Proyectos destacados
@@ -212,4 +214,3 @@ Abrir el proyecto correspondiente en Visual Studio y ejecutar con `Ctrl + F5`.
 Para la mesa de ayuda, seguir la [guia de ejecucion con .NET CLI](Web/01-MesaAyuda/README.md#ejecutar-localmente). No requiere Visual Studio ni SQL Server.
 
 Para la API de reservas, seguir la [guia de ejecucion y recorrido HTTP](WebApi/05-ReservasEspacios/README.md#ejecutar). La credencial se configura en privado y no se incluye en el repositorio.
-
